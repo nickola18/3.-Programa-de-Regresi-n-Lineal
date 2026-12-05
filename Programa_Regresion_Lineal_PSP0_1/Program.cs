@@ -1,4 +1,5 @@
-﻿using System.Globalization;
+﻿using System;
+using System.Globalization;
 
 namespace RegresionPSP
 {
@@ -21,7 +22,7 @@ namespace RegresionPSP
         /// <summary>Primer nodo de la lista; null si la lista está vacía.</summary>
         public NodoPar Primero { get; private set; }
 
-        /// <summary>Cantidad n de pares almacenados.</summary>
+        /// <summary>Cantidad n de pares almacenados enl programa.</summary>
         public int Cantidad { get; private set; }
 
         /// <summary>Agrega un par de datos (x, y) al final de la lista.</summary>
